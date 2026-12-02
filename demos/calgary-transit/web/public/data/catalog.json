@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-30T23:59:05+00:00",
+  "generated_at": "2026-12-02T08:32:19+00:00",
   "last_loaded": {
-    "ridership_monthly": "2026-11-30T23:56:31Z",
-    "service_hours_monthly": "2026-11-30T23:56:31Z",
-    "service_requests_311": "2026-11-30T23:56:34Z"
+    "ridership_monthly": "2026-12-02T08:30:26Z",
+    "service_hours_monthly": "2026-12-02T08:30:26Z",
+    "service_requests_311": "2026-12-02T08:30:29Z"
   },
   "tables": [
     {
@@ -126,7 +126,7 @@
       "name": "service_requests_by_community",
       "file": "service_requests_by_community.parquet",
       "description": "Grain: one row per year x community x service category. Calgary Transit public requests that have a community recorded (about 27% of requests have no community and are excluded). Use for questions about where requests come from. Latitude and longitude are the community centre point.",
-      "row_count": 21286,
+      "row_count": 21290,
       "columns": [
         {
           "name": "year",
@@ -237,7 +237,7 @@
       "name": "transit_monthly_kpis",
       "file": "transit_monthly_kpis.parquet",
       "description": "Grain: one row per month, from 2012-01. System-level Calgary Transit KPIs combining ridership, service hours and customer 311 requests. Use for any question about overall trends, totals by year, or efficiency. Ridership and service hours are null for months the City has not yet published.",
-      "row_count": 179,
+      "row_count": 180,
       "columns": [
         {
           "name": "month",
