@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-03T13:09:55+00:00",
+  "generated_at": "2026-12-04T19:39:49+00:00",
   "last_loaded": {
-    "ridership_monthly": "2026-12-03T13:07:49Z",
-    "service_hours_monthly": "2026-12-03T13:07:50Z",
-    "service_requests_311": "2026-12-03T13:07:52Z"
+    "ridership_monthly": "2026-12-04T19:37:11Z",
+    "service_hours_monthly": "2026-12-04T19:37:12Z",
+    "service_requests_311": "2026-12-04T19:37:18Z"
   },
   "tables": [
     {
@@ -126,7 +126,7 @@
       "name": "service_requests_by_community",
       "file": "service_requests_by_community.parquet",
       "description": "Grain: one row per year x community x service category. Calgary Transit public requests that have a community recorded (about 27% of requests have no community and are excluded). Use for questions about where requests come from. Latitude and longitude are the community centre point.",
-      "row_count": 21294,
+      "row_count": 21297,
       "columns": [
         {
           "name": "year",
@@ -169,7 +169,7 @@
       "name": "service_requests_monthly",
       "file": "service_requests_monthly.parquet",
       "description": "Grain: one row per month x department x program x service category, from 2010. Public 311 requests only. Use for questions about request volumes, categories of complaints, or how fast requests are closed. Do not sum median or percentage columns across rows; re-aggregate requests instead.",
-      "row_count": 2195,
+      "row_count": 2196,
       "columns": [
         {
           "name": "month",
