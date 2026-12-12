@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-11T04:12:21+00:00",
+  "generated_at": "2026-12-12T04:00:15+00:00",
   "last_loaded": {
-    "ridership_monthly": "2026-12-11T04:10:25Z",
-    "service_hours_monthly": "2026-12-11T04:10:26Z",
-    "service_requests_311": "2026-12-11T04:10:27Z"
+    "ridership_monthly": "2026-12-12T03:58:03Z",
+    "service_hours_monthly": "2026-12-12T03:58:03Z",
+    "service_requests_311": "2026-12-12T03:58:06Z"
   },
   "tables": [
     {
