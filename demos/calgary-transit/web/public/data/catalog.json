@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T17:32:27+00:00",
+  "generated_at": "2026-12-26T16:48:36+00:00",
   "last_loaded": {
-    "ridership_monthly": "2026-12-25T17:30:03Z",
-    "service_hours_monthly": "2026-12-25T17:30:04Z",
-    "service_requests_311": "2026-12-25T17:30:22Z"
+    "ridership_monthly": "2026-12-26T16:46:39Z",
+    "service_hours_monthly": "2026-12-26T16:46:40Z",
+    "service_requests_311": "2026-12-26T16:46:43Z"
   },
   "tables": [
     {
@@ -126,7 +126,7 @@
       "name": "service_requests_by_community",
       "file": "service_requests_by_community.parquet",
       "description": "Grain: one row per year x community x service category. Calgary Transit public requests that have a community recorded (about 27% of requests have no community and are excluded). Use for questions about where requests come from. Latitude and longitude are the community centre point.",
-      "row_count": 21334,
+      "row_count": 21335,
       "columns": [
         {
           "name": "year",
